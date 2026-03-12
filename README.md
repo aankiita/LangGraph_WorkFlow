@@ -1,4 +1,4 @@
-# LangGraph Workflows Examples
+# LangGraph Workflows 
 
 This repository contains simple examples of different **LangGraph workflows** built using Python.
 The goal of this project is to understand how **LangGraph structures AI workflows using graphs instead of simple chains**.
